@@ -4,7 +4,7 @@ Check to make sure the arduino usb cord is functional***** (Upload arduinoISP sk
 
 Using Mega 2560 - Burning Bootloader
 Upload arduinoISP sketch to the mega
-Hook up 5V, GND, reset, MISO, MOSI, SCK
+Hook up 5V, GND, reset, MISO, MOSI, SCK on RPD to the digital pins *******NOT ICSP HEADER**********
 Use a 100 nF capacitor between 5V and reset on the mega, without this, you will get a sync error.
 Ensure Port in Tools>Port:COM is selected to the mega 2560 option
 Then change Board in Tools>Board: to "Arduino/Genuine Uno" 
