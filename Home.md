@@ -12,4 +12,15 @@ Set Programmer in Tools>Programmer to "Arduino as ISP"
 Now burn the bootloader
 
 Uploading Code
+Connect Tx to pin 31 (using the via nearby)
+Connect Rx to pin 30 at the top of R25
+Connect Reset
+Choose the right board and port
+If this doesn't work, try a different cord
+Your board needs to be powered separately from the arduino board
+
+
+
+Things that I tried that didn't work:
+-
 
